@@ -1,0 +1,15 @@
+T = 0.38076000000000004286
+records {'imp': 29733, 'leaf': 19980, 'spl': 19979, 'big': 441} | checks 47539 open nodes 0 problems 0 [] 5s
+passed in an earlier run 38062 to do 9477
+39000 of 47539 681s
+40000 of 47539 1008s
+41000 of 47539 1357s
+42000 of 47539 1662s
+43000 of 47539 1925s
+44000 of 47539 2184s
+45000 of 47539 2449s
+46000 of 47539 2715s
+47000 of 47539 3004s
+leaf checked 19980 failed 0 [] smallest V-T 1.60e-09
+imp checked 27559 failed 0 [] smallest V-T 0.00e+00
+3146s ALL PROVEN
